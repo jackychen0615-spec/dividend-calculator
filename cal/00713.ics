@@ -75,4 +75,38 @@ DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
  二代健保補充保費後）。\nhttps://gulicalc.com/articles/00713-div
  idend-calculator
 END:VEVENT
+BEGIN:VEVENT
+UID:buy-00713-2026-12-21@gulicalc.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:00713 最後買進日（12/21 除息）
+DESCRIPTION:00713 元大台灣高息低波 將在 12/21 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00713-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00713 最後買進日（12/21 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00713-2026-12-21@gulicalc.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:00713 元大台灣高息低波 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00713-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00713-2027-01-11@gulicalc.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:00713 元大台灣高息低波 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00713-div
+ idend-calculator
+END:VEVENT
 END:VCALENDAR

@@ -1,35 +1,5 @@
 [
  {
-  "code": "2612",
-  "name": "中航",
-  "kind": "息",
-  "ex": "2026-06-01",
-  "cash": 2.2,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "6176",
-  "name": "瑞儀",
-  "kind": "息",
-  "ex": "2026-06-01",
-  "cash": 3.5,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "6909",
-  "name": "創控",
-  "kind": "息",
-  "ex": "2026-06-01",
-  "cash": 1.000142,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
   "code": "00939",
   "name": "統一台灣高息動能",
   "kind": "息",
@@ -126,7 +96,7 @@
   "ex": "2026-06-02",
   "cash": 1.0,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-02",
   "slug": null
  },
  {
@@ -176,7 +146,7 @@
   "ex": "2026-06-08",
   "cash": 0.098474,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-03",
   "slug": null
  },
  {
@@ -626,7 +596,7 @@
   "ex": "2026-06-15",
   "cash": 0.5,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-07",
   "slug": null
  },
  {
@@ -766,7 +736,7 @@
   "ex": "2026-06-16",
   "cash": 1.25,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-13",
   "slug": null
  },
  {
@@ -816,7 +786,7 @@
   "ex": "2026-06-16",
   "cash": 0.32,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-06",
   "slug": null
  },
  {
@@ -906,7 +876,7 @@
   "ex": "2026-06-16",
   "cash": 0.22,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-10",
   "slug": null
  },
  {
@@ -916,7 +886,7 @@
   "ex": "2026-06-16",
   "cash": 0.198,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-09",
   "slug": null
  },
  {
@@ -926,7 +896,7 @@
   "ex": "2026-06-16",
   "cash": 0.1,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-09",
   "slug": null
  },
  {
@@ -936,7 +906,7 @@
   "ex": "2026-06-16",
   "cash": 0.63,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-09",
   "slug": null
  },
  {
@@ -1176,7 +1146,7 @@
   "ex": "2026-06-17",
   "cash": 3.8,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-16",
   "slug": null
  },
  {
@@ -1326,7 +1296,7 @@
   "ex": "2026-06-17",
   "cash": 2.0,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-17",
   "slug": null
  },
  {
@@ -1386,7 +1356,7 @@
   "ex": "2026-06-17",
   "cash": 1.999999,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-17",
   "slug": null
  },
  {
@@ -1416,7 +1386,7 @@
   "ex": "2026-06-18",
   "cash": 0.66,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-13",
   "slug": null
  },
  {
@@ -1686,7 +1656,7 @@
   "ex": "2026-06-22",
   "cash": 0.893401,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-08",
   "slug": null
  },
  {
@@ -1836,7 +1806,7 @@
   "ex": "2026-06-24",
   "cash": 0.205,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-20",
   "slug": null
  },
  {
@@ -2526,7 +2496,7 @@
   "ex": "2026-06-30",
   "cash": 2.2,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-24",
   "slug": null
  },
  {
@@ -2966,7 +2936,7 @@
   "ex": "2026-07-01",
   "cash": 4.8,
   "stock_rate": null,
-  "pay": "2026-07-24",
+  "pay": null,
   "slug": null
  },
  {
@@ -3836,7 +3806,7 @@
   "ex": "2026-07-08",
   "cash": 5.0,
   "stock_rate": null,
-  "pay": "2026-07-31",
+  "pay": null,
   "slug": null
  },
  {
@@ -4936,7 +4906,7 @@
   "ex": "2026-07-16",
   "cash": 1.92,
   "stock_rate": null,
-  "pay": "2026-08-10",
+  "pay": null,
   "slug": null
  },
  {
@@ -5016,7 +4986,7 @@
   "ex": "2026-07-16",
   "cash": 2.46,
   "stock_rate": null,
-  "pay": "2026-08-10",
+  "pay": null,
   "slug": null
  },
  {
@@ -5476,7 +5446,7 @@
   "ex": "2026-07-16",
   "cash": 13.418095,
   "stock_rate": null,
-  "pay": "2026-08-12",
+  "pay": null,
   "slug": null
  },
  {
@@ -5666,7 +5636,7 @@
   "ex": "2026-07-20",
   "cash": 2.5,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-08-14",
   "slug": null
  },
  {
@@ -6186,7 +6156,7 @@
   "ex": "2026-07-23",
   "cash": 3.0,
   "stock_rate": null,
-  "pay": "2026-08-14",
+  "pay": null,
   "slug": null
  },
  {
@@ -6456,7 +6426,7 @@
   "ex": "2026-07-27",
   "cash": 0.25,
   "stock_rate": null,
-  "pay": "2026-08-20",
+  "pay": null,
   "slug": null
  },
  {
@@ -6726,7 +6696,7 @@
   "ex": "2026-07-30",
   "cash": 15.0,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-08-27",
   "slug": null
  },
  {
@@ -6966,7 +6936,7 @@
   "ex": "2026-07-31",
   "cash": 3.0,
   "stock_rate": null,
-  "pay": "2026-09-29",
+  "pay": null,
   "slug": null
  },
  {
@@ -7136,7 +7106,7 @@
   "ex": "2026-08-04",
   "cash": 1.027678,
   "stock_rate": null,
-  "pay": "2026-08-28",
+  "pay": null,
   "slug": null
  },
  {
@@ -7246,7 +7216,7 @@
   "ex": "2026-08-05",
   "cash": 0.481191,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-09-04",
   "slug": null
  },
  {
@@ -7656,7 +7626,7 @@
   "ex": "2026-08-17",
   "cash": 0.35,
   "stock_rate": null,
-  "pay": "2026-09-04",
+  "pay": null,
   "slug": null
  },
  {
@@ -7746,7 +7716,7 @@
   "ex": "2026-08-18",
   "cash": 2.19,
   "stock_rate": null,
-  "pay": "2026-09-04",
+  "pay": null,
   "slug": null
  },
  {
@@ -7786,7 +7756,7 @@
   "ex": "2026-08-18",
   "cash": 4.6,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-09-11",
   "slug": null
  },
  {
@@ -7796,7 +7766,7 @@
   "ex": "2026-08-18",
   "cash": 1.55,
   "stock_rate": null,
-  "pay": "2026-09-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -7806,7 +7776,7 @@
   "ex": "2026-08-18",
   "cash": 2.05,
   "stock_rate": null,
-  "pay": "2026-09-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -7866,7 +7836,7 @@
   "ex": "2026-08-18",
   "cash": 0.32,
   "stock_rate": null,
-  "pay": "2026-09-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -7956,7 +7926,7 @@
   "ex": "2026-08-18",
   "cash": 0.57,
   "stock_rate": null,
-  "pay": "2026-09-04",
+  "pay": null,
   "slug": null
  },
  {
@@ -7966,7 +7936,7 @@
   "ex": "2026-08-18",
   "cash": 0.638,
   "stock_rate": null,
-  "pay": "2026-09-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -7986,7 +7956,7 @@
   "ex": "2026-08-18",
   "cash": 0.64,
   "stock_rate": null,
-  "pay": "2026-09-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -8056,7 +8026,7 @@
   "ex": "2026-08-19",
   "cash": 1.458,
   "stock_rate": null,
-  "pay": "2026-09-14",
+  "pay": null,
   "slug": null
  },
  {
@@ -8266,7 +8236,7 @@
   "ex": "2026-08-21",
   "cash": 0.21,
   "stock_rate": null,
-  "pay": "2026-09-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -8276,7 +8246,7 @@
   "ex": "2026-08-21",
   "cash": 0.85,
   "stock_rate": null,
-  "pay": "2026-09-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -8376,7 +8346,7 @@
   "ex": "2026-08-25",
   "cash": 0.24,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-09-18",
   "slug": null
  },
  {
@@ -9186,7 +9156,7 @@
   "ex": "2026-09-03",
   "cash": 0.116588,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-08",
   "slug": null
  },
  {
@@ -9216,7 +9186,7 @@
   "ex": "2026-09-07",
   "cash": 0.09872,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-13",
   "slug": null
  },
  {
@@ -9344,9 +9314,9 @@
   "name": "神達",
   "kind": "權息",
   "ex": "2026-09-09",
-  "cash": 3.0,
+  "cash": null,
   "stock_rate": null,
-  "pay": "2026-10-08",
+  "pay": null,
   "slug": null
  },
  {
@@ -9376,7 +9346,7 @@
   "ex": "2026-09-10",
   "cash": 0.800477,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-15",
   "slug": null
  },
  {
@@ -9476,7 +9446,7 @@
   "ex": "2026-09-15",
   "cash": 0.9,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-12",
   "slug": null
  },
  {
@@ -9496,7 +9466,7 @@
   "ex": "2026-09-15",
   "cash": 3.5,
   "stock_rate": null,
-  "pay": "2026-10-13",
+  "pay": null,
   "slug": null
  },
  {
@@ -9506,7 +9476,7 @@
   "ex": "2026-09-16",
   "cash": 0.36,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-13",
   "slug": null
  },
  {
@@ -9536,7 +9506,7 @@
   "ex": "2026-09-16",
   "cash": 1.45,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-15",
   "slug": null
  },
  {
@@ -9576,7 +9546,7 @@
   "ex": "2026-09-16",
   "cash": 1.0,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-07",
   "slug": null
  },
  {
@@ -9676,7 +9646,7 @@
   "ex": "2026-09-16",
   "cash": 0.22,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-15",
   "slug": null
  },
  {
@@ -9686,7 +9656,7 @@
   "ex": "2026-09-16",
   "cash": 0.189,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-14",
   "slug": null
  },
  {
@@ -9696,7 +9666,7 @@
   "ex": "2026-09-16",
   "cash": 0.215,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-14",
   "slug": null
  },
  {
@@ -9706,7 +9676,7 @@
   "ex": "2026-09-16",
   "cash": 0.63,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-13",
   "slug": null
  },
  {
@@ -9756,7 +9726,7 @@
   "ex": "2026-09-16",
   "cash": 0.29,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-15",
   "slug": null
  },
  {
@@ -9856,7 +9826,7 @@
   "ex": "2026-09-18",
   "cash": 0.77,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-15",
   "slug": null
  },
  {
@@ -9896,7 +9866,7 @@
   "ex": "2026-09-23",
   "cash": 0.815,
   "stock_rate": null,
-  "pay": "2026-10-20",
+  "pay": null,
   "slug": null
  },
  {
@@ -10596,7 +10566,7 @@
   "ex": "2026-10-27",
   "cash": 0.268,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-11-20",
   "slug": null
  },
  {
@@ -10656,7 +10626,7 @@
   "ex": "2026-11-02",
   "cash": 5.0,
   "stock_rate": null,
-  "pay": "2026-12-08",
+  "pay": null,
   "slug": null
  },
  {
@@ -10736,7 +10706,7 @@
   "ex": "2026-11-04",
   "cash": 2.0,
   "stock_rate": null,
-  "pay": "2026-11-27",
+  "pay": null,
   "slug": null
  },
  {
@@ -10786,7 +10756,7 @@
   "ex": "2026-11-16",
   "cash": 0.35,
   "stock_rate": null,
-  "pay": "2026-12-04",
+  "pay": null,
   "slug": null
  },
  {
@@ -10806,7 +10776,7 @@
   "ex": "2026-11-16",
   "cash": 2.0,
   "stock_rate": null,
-  "pay": "2026-12-04",
+  "pay": null,
   "slug": null
  },
  {
@@ -10836,7 +10806,7 @@
   "ex": "2026-11-17",
   "cash": 2.0,
   "stock_rate": null,
-  "pay": "2026-12-04",
+  "pay": null,
   "slug": null
  },
  {
@@ -10846,7 +10816,7 @@
   "ex": "2026-11-17",
   "cash": 1.721,
   "stock_rate": null,
-  "pay": "2026-12-10",
+  "pay": null,
   "slug": null
  },
  {
@@ -10876,7 +10846,7 @@
   "ex": "2026-11-17",
   "cash": 1.55,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -10886,7 +10856,7 @@
   "ex": "2026-11-17",
   "cash": 4.0,
   "stock_rate": null,
-  "pay": "2026-12-10",
+  "pay": null,
   "slug": null
  },
  {
@@ -10896,7 +10866,7 @@
   "ex": "2026-11-17",
   "cash": 1.0,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -10936,7 +10906,7 @@
   "ex": "2026-11-17",
   "cash": 0.35,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -11016,7 +10986,7 @@
   "ex": "2026-11-17",
   "cash": 0.76,
   "stock_rate": null,
-  "pay": "2026-12-04",
+  "pay": null,
   "slug": null
  },
  {
@@ -11026,7 +10996,7 @@
   "ex": "2026-11-17",
   "cash": 0.688,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -11046,7 +11016,7 @@
   "ex": "2026-11-17",
   "cash": 0.78,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -11076,7 +11046,7 @@
   "ex": "2026-11-18",
   "cash": 1.828,
   "stock_rate": null,
-  "pay": "2026-12-14",
+  "pay": null,
   "slug": null
  },
  {
@@ -11096,7 +11066,7 @@
   "ex": "2026-11-18",
   "cash": 3.02,
   "stock_rate": null,
-  "pay": "2026-12-14",
+  "pay": null,
   "slug": null
  },
  {
@@ -11116,7 +11086,7 @@
   "ex": "2026-11-18",
   "cash": 2.0,
   "stock_rate": null,
-  "pay": "2026-12-17",
+  "pay": null,
   "slug": null
  },
  {
@@ -11136,7 +11106,7 @@
   "ex": "2026-11-19",
   "cash": 0.215313,
   "stock_rate": null,
-  "pay": "2026-12-21",
+  "pay": null,
   "slug": null
  },
  {
@@ -11156,7 +11126,7 @@
   "ex": "2026-11-20",
   "cash": 4.5,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -11166,7 +11136,7 @@
   "ex": "2026-11-20",
   "cash": 2.7,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -11176,7 +11146,7 @@
   "ex": "2026-11-20",
   "cash": 0.21,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -11186,7 +11156,7 @@
   "ex": "2026-11-20",
   "cash": 1.0,
   "stock_rate": null,
-  "pay": "2026-12-11",
+  "pay": null,
   "slug": null
  },
  {
@@ -11206,7 +11176,7 @@
   "ex": "2026-11-24",
   "cash": 7.0,
   "stock_rate": null,
-  "pay": "2026-12-18",
+  "pay": null,
   "slug": null
  },
  {
@@ -11216,7 +11186,7 @@
   "ex": "2026-11-24",
   "cash": 0.75,
   "stock_rate": null,
-  "pay": "2026-12-18",
+  "pay": null,
   "slug": null
  },
  {
@@ -11226,7 +11196,7 @@
   "ex": "2026-11-24",
   "cash": 2.6,
   "stock_rate": null,
-  "pay": "2026-12-17",
+  "pay": null,
   "slug": null
  },
  {
@@ -11236,7 +11206,7 @@
   "ex": "2026-11-26",
   "cash": 0.33,
   "stock_rate": null,
-  "pay": "2026-12-22",
+  "pay": null,
   "slug": null
  },
  {
@@ -11256,7 +11226,7 @@
   "ex": "2026-11-30",
   "cash": 0.5,
   "stock_rate": null,
-  "pay": "2026-12-28",
+  "pay": null,
   "slug": null
  },
  {
@@ -11284,7 +11254,7 @@
   "name": "主動中信台灣收益",
   "kind": "息",
   "ex": "2026-12-02",
-  "cash": null,
+  "cash": 0.138,
   "stock_rate": null,
   "pay": "2026-12-29",
   "slug": null
@@ -11294,7 +11264,7 @@
   "name": "群益科技高息成長",
   "kind": "息",
   "ex": "2026-12-03",
-  "cash": null,
+  "cash": 0.058,
   "stock_rate": null,
   "pay": "2026-12-30",
   "slug": null
@@ -11304,7 +11274,7 @@
   "name": "群益優選非投等債",
   "kind": "息",
   "ex": "2026-12-03",
-  "cash": null,
+  "cash": 0.067,
   "stock_rate": null,
   "pay": "2026-12-30",
   "slug": null
@@ -11314,7 +11284,7 @@
   "name": "群益ESG投等債0-5",
   "kind": "息",
   "ex": "2026-12-03",
-  "cash": null,
+  "cash": 0.053,
   "stock_rate": null,
   "pay": "2026-12-30",
   "slug": null
@@ -11336,7 +11306,7 @@
   "ex": "2026-12-03",
   "cash": 0.624652,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-08",
   "slug": null
  },
  {
@@ -11356,7 +11326,7 @@
   "ex": "2026-12-04",
   "cash": 0.199892,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-12-31",
   "slug": null
  },
  {
@@ -11366,7 +11336,7 @@
   "ex": "2026-12-04",
   "cash": 0.141372,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-07",
   "slug": null
  },
  {
@@ -11396,7 +11366,7 @@
   "ex": "2026-12-08",
   "cash": 0.00915,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-12-30",
   "slug": null
  },
  {
@@ -11406,7 +11376,7 @@
   "ex": "2026-12-08",
   "cash": 1.0,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-08",
   "slug": null
  },
  {
@@ -11416,7 +11386,7 @@
   "ex": "2026-12-08",
   "cash": 2.3,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-06",
   "slug": null
  },
  {
@@ -11446,7 +11416,7 @@
   "ex": "2026-12-10",
   "cash": 3.0,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-07",
   "slug": null
  },
  {
@@ -11466,7 +11436,7 @@
   "ex": "2026-12-11",
   "cash": 0.386678,
   "stock_rate": 0.02416742,
-  "pay": null,
+  "pay": "2027-01-14",
   "slug": null
  },
  {
@@ -11476,7 +11446,317 @@
   "ex": "2026-12-11",
   "cash": 0.6067,
   "stock_rate": null,
+  "pay": "2027-03-17",
+  "slug": null
+ },
+ {
+  "code": "00401A",
+  "name": "主動摩根台灣鑫收",
+  "kind": "息",
+  "ex": "2026-12-14",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-05",
+  "slug": null
+ },
+ {
+  "code": "00936",
+  "name": "台新永續高息中小",
+  "kind": "息",
+  "ex": "2026-12-15",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-06",
+  "slug": "00936-dividend-calculator"
+ },
+ {
+  "code": "00962",
+  "name": "台新AI優息動能",
+  "kind": "息",
+  "ex": "2026-12-15",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-06",
+  "slug": null
+ },
+ {
+  "code": "00404A",
+  "name": "主動聯博動能50",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-11",
+  "slug": null
+ },
+ {
+  "code": "00730",
+  "name": "富邦臺灣優質高息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": null
+ },
+ {
+  "code": "00881",
+  "name": "國泰台灣科技龍頭",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": null
+ },
+ {
+  "code": "00896",
+  "name": "中信綠能及電動車",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00900",
+  "name": "富邦特選高股息30",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": "00900-dividend-calculator"
+ },
+ {
+  "code": "00915",
+  "name": "凱基優選高股息30",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": "00915-dividend-calculator"
+ },
+ {
+  "code": "00919",
+  "name": "群益台灣精選高息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": "00919-dividend-calculator"
+ },
+ {
+  "code": "00921",
+  "name": "兆豐龍頭等權重",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-06",
+  "slug": null
+ },
+ {
+  "code": "00926",
+  "name": "凱基全球菁英55",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00934",
+  "name": "中信成長高股息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": "00934-dividend-calculator"
+ },
+ {
+  "code": "00943",
+  "name": "兆豐電子高息等權",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-06",
+  "slug": "00943-dividend-calculator"
+ },
+ {
+  "code": "00944",
+  "name": "野村趨勢動能高息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00945B",
+  "name": "凱基美國非投等債",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00952",
+  "name": "凱基台灣AI50",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00961",
+  "name": "FT臺灣永續高息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": null
+ },
+ {
+  "code": "00963",
+  "name": "中信全球高股息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00964",
+  "name": "中信亞太高股息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00971",
+  "name": "野村美國研發龍頭",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00972",
+  "name": "野村日本動能高息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "009802",
+  "name": "富邦旗艦50",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": null
+ },
+ {
+  "code": "009803",
+  "name": "玉山市值動能50",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-08",
+  "slug": null
+ },
+ {
+  "code": "009809",
+  "name": "富邦淨零ESG50",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": null
+ },
+ {
+  "code": "00981A",
+  "name": "主動統一台股增長",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-11",
+  "slug": null
+ },
+ {
+  "code": "00981T",
+  "name": "平衡凱基雙核收息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00982D",
+  "name": "主動富邦動態入息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": null
+ },
+ {
+  "code": "00983D",
+  "name": "主動富邦複合收益",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-12",
+  "slug": null
+ },
+ {
+  "code": "00991B",
+  "name": "貝萊德A級公司債",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
   "pay": null,
+  "slug": null
+ },
+ {
+  "code": "00999A",
+  "name": "主動野村臺灣高息",
+  "kind": "息",
+  "ex": "2026-12-16",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
   "slug": null
  },
  {
@@ -11486,7 +11766,7 @@
   "ex": "2026-12-17",
   "cash": 0.090146,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-07",
   "slug": null
  },
  {
@@ -11496,8 +11776,38 @@
   "ex": "2026-12-17",
   "cash": 0.8,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-15",
   "slug": null
+ },
+ {
+  "code": "00728",
+  "name": "第一金工業30",
+  "kind": "息",
+  "ex": "2026-12-18",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": null
+ },
+ {
+  "code": "00918",
+  "name": "大華優利高填息30",
+  "kind": "息",
+  "ex": "2026-12-18",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-13",
+  "slug": "00918-dividend-calculator"
+ },
+ {
+  "code": "00713",
+  "name": "元大台灣高息低波",
+  "kind": "息",
+  "ex": "2026-12-21",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-11",
+  "slug": "00713-dividend-calculator"
  },
  {
   "code": "1817",
@@ -11506,7 +11816,17 @@
   "ex": "2026-12-21",
   "cash": 1.8,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-22",
+  "slug": null
+ },
+ {
+  "code": "00907",
+  "name": "永豐優息存股",
+  "kind": "息",
+  "ex": "2026-12-23",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-19",
   "slug": null
  },
  {
@@ -11516,7 +11836,7 @@
   "ex": "2026-12-30",
   "cash": 1.9,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-28",
   "slug": null
  }
 ]

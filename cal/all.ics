@@ -3033,4 +3033,276 @@ DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
  二代健保補充保費後）。\nhttps://gulicalc.com/articles/tsmc-divi
  dend-calculator
 END:VEVENT
+BEGIN:VEVENT
+UID:buy-00936-2026-12-15@gulicalc.com
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:00936 最後買進日（12/15 除息）
+DESCRIPTION:00936 台新永續高息中小 將在 12/15 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00936-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00936 最後買進日（12/15 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00936-2026-12-15@gulicalc.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:00936 台新永續高息中小 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00936-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00936-2027-01-06@gulicalc.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:00936 台新永續高息中小 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00936-div
+ idend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:buy-00900-2026-12-16@gulicalc.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:00900 最後買進日（12/16 除息）
+DESCRIPTION:00900 富邦特選高股息30 將在 12/16 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00900-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00900 最後買進日（12/16 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00900-2026-12-16@gulicalc.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:00900 富邦特選高股息30 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00900-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00900-2027-01-12@gulicalc.com
+DTSTAMP:20270112T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:00900 富邦特選高股息30 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
+ idend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:buy-00915-2026-12-16@gulicalc.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:00915 最後買進日（12/16 除息）
+DESCRIPTION:00915 凱基優選高股息30 將在 12/16 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00915-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00915 最後買進日（12/16 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00915-2026-12-16@gulicalc.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:00915 凱基優選高股息30 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00915-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00915-2027-01-13@gulicalc.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:00915 凱基優選高股息30 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00915-div
+ idend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:buy-00919-2026-12-16@gulicalc.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:00919 最後買進日（12/16 除息）
+DESCRIPTION:00919 群益台灣精選高息 將在 12/16 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00919-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00919 最後買進日（12/16 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00919-2026-12-16@gulicalc.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:00919 群益台灣精選高息 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00919-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00919-2027-01-13@gulicalc.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:00919 群益台灣精選高息 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00919-div
+ idend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:buy-00934-2026-12-16@gulicalc.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:00934 最後買進日（12/16 除息）
+DESCRIPTION:00934 中信成長高股息 將在 12/16 除息（金額待公
+ 告）。今天收盤時持有，才領得到這次配息。\n試算：htt
+ ps://gulicalc.com/articles/00934-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00934 最後買進日（12/16 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00934-2026-12-16@gulicalc.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:00934 中信成長高股息 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00934-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00934-2027-01-13@gulicalc.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:00934 中信成長高股息 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00934-div
+ idend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:buy-00943-2026-12-16@gulicalc.com
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:00943 最後買進日（12/16 除息）
+DESCRIPTION:00943 兆豐電子高息等權 將在 12/16 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00943-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00943 最後買進日（12/16 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00943-2026-12-16@gulicalc.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:00943 兆豐電子高息等權 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00943-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00943-2027-01-06@gulicalc.com
+DTSTAMP:20270106T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:00943 兆豐電子高息等權 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00943-div
+ idend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:buy-00918-2026-12-18@gulicalc.com
+DTSTAMP:20261217T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:00918 最後買進日（12/18 除息）
+DESCRIPTION:00918 大華優利高填息30 將在 12/18 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00918-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00918 最後買進日（12/18 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00918-2026-12-18@gulicalc.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:00918 大華優利高填息30 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00918-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00918-2027-01-13@gulicalc.com
+DTSTAMP:20270113T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:00918 大華優利高填息30 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00918-div
+ idend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:buy-00713-2026-12-21@gulicalc.com
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:00713 最後買進日（12/21 除息）
+DESCRIPTION:00713 元大台灣高息低波 將在 12/21 除息（金額待
+ 公告）。今天收盤時持有，才領得到這次配息。\n試算：
+ https://gulicalc.com/articles/00713-dividend-calculator
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:00713 最後買進日（12/21 除息）
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ex-00713-2026-12-21@gulicalc.com
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:00713 元大台灣高息低波 除息（金額待公告）
+DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
+ ttps://gulicalc.com/articles/00713-dividend-calculator
+END:VEVENT
+BEGIN:VEVENT
+UID:pay-00713-2027-01-11@gulicalc.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:00713 元大台灣高息低波 股利發放（金額待公告）
+DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
+ 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00713-div
+ idend-calculator
+END:VEVENT
 END:VCALENDAR
