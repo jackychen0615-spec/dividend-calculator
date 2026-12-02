@@ -1,115 +1,5 @@
 [
  {
-  "code": "00939",
-  "name": "統一台灣高息動能",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 0.072,
-  "stock_rate": null,
-  "pay": "2026-06-25",
-  "slug": "00939-dividend-calculator"
- },
- {
-  "code": "00946",
-  "name": "群益科技高息成長",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 0.058,
-  "stock_rate": null,
-  "pay": "2026-06-29",
-  "slug": null
- },
- {
-  "code": "00953B",
-  "name": "群益優選非投等債",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 0.061,
-  "stock_rate": null,
-  "pay": "2026-06-29",
-  "slug": null
- },
- {
-  "code": "00984D",
-  "name": "主動聯博全球非投",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 0.085,
-  "stock_rate": null,
-  "pay": "2026-06-25",
-  "slug": null
- },
- {
-  "code": "00985B",
-  "name": "群益ESG投等債0-5",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 0.048,
-  "stock_rate": null,
-  "pay": "2026-06-29",
-  "slug": null
- },
- {
-  "code": "1323",
-  "name": "永裕",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 0.9,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "2313",
-  "name": "華通",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 2.8,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "2548",
-  "name": "華固",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 8.0,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "4555",
-  "name": "氣立",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 0.5,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "4912",
-  "name": "聯德控股-KY",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 1.0,
-  "stock_rate": null,
-  "pay": "2026-07-02",
-  "slug": null
- },
- {
-  "code": "8487",
-  "name": "愛爾達-創",
-  "kind": "息",
-  "ex": "2026-06-02",
-  "cash": 4.806,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
   "code": "2642",
   "name": "宅配通",
   "kind": "息",
@@ -11746,7 +11636,7 @@
   "ex": "2026-12-16",
   "cash": null,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2027-01-13",
   "slug": null
  },
  {
