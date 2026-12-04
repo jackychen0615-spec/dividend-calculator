@@ -1,15 +1,5 @@
 [
  {
-  "code": "2642",
-  "name": "宅配通",
-  "kind": "息",
-  "ex": "2026-06-03",
-  "cash": 0.5,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
   "code": "3356",
   "name": "奇偶",
   "kind": "息",
@@ -976,7 +966,7 @@
   "ex": "2026-06-17",
   "cash": 0.31,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-14",
   "slug": null
  },
  {
@@ -986,7 +976,7 @@
   "ex": "2026-06-17",
   "cash": 0.2,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-14",
   "slug": null
  },
  {
@@ -996,7 +986,7 @@
   "ex": "2026-06-17",
   "cash": 0.235,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-14",
   "slug": null
  },
  {
@@ -9666,7 +9656,7 @@
   "ex": "2026-09-17",
   "cash": 0.39,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-16",
   "slug": null
  },
  {
@@ -9676,7 +9666,7 @@
   "ex": "2026-09-17",
   "cash": 0.2,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-16",
   "slug": null
  },
  {
@@ -9686,7 +9676,7 @@
   "ex": "2026-09-17",
   "cash": 0.2,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-16",
   "slug": null
  },
  {
@@ -11244,7 +11234,7 @@
   "name": "主動國泰動能高息",
   "kind": "息",
   "ex": "2026-12-08",
-  "cash": null,
+  "cash": 0.06,
   "stock_rate": null,
   "pay": "2027-01-05",
   "slug": null
@@ -11650,6 +11640,46 @@
   "slug": null
  },
  {
+  "code": "00710B",
+  "name": "復華彭博非投等債",
+  "kind": "息",
+  "ex": "2026-12-17",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-14",
+  "slug": null
+ },
+ {
+  "code": "00711B",
+  "name": "復華彭博新興債",
+  "kind": "息",
+  "ex": "2026-12-17",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-14",
+  "slug": null
+ },
+ {
+  "code": "00712",
+  "name": "復華富時不動產",
+  "kind": "息",
+  "ex": "2026-12-17",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-14",
+  "slug": null
+ },
+ {
+  "code": "00929",
+  "name": "復華台灣科技優息",
+  "kind": "息",
+  "ex": "2026-12-17",
+  "cash": null,
+  "stock_rate": null,
+  "pay": "2027-01-14",
+  "slug": "00929-dividend-calculator"
+ },
+ {
   "code": "01010T",
   "name": "京城樂富R1",
   "kind": "息",
@@ -11657,6 +11687,16 @@
   "cash": 0.090146,
   "stock_rate": null,
   "pay": "2027-01-07",
+  "slug": null
+ },
+ {
+  "code": "3040",
+  "name": "遠見",
+  "kind": "息",
+  "ex": "2026-12-17",
+  "cash": 3.5,
+  "stock_rate": null,
+  "pay": "2027-01-15",
   "slug": null
  },
  {
