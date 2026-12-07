@@ -1,15 +1,5 @@
 [
  {
-  "code": "6525",
-  "name": "捷敏-KY",
-  "kind": "息",
-  "ex": "2026-06-05",
-  "cash": 5.0,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
   "code": "01010T",
   "name": "京城樂富R1",
   "kind": "息",
