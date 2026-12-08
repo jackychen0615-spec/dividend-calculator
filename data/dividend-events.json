@@ -2226,7 +2226,7 @@
   "ex": "2026-06-29",
   "cash": 0.834859,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-24",
   "slug": null
  },
  {
@@ -2336,7 +2336,7 @@
   "ex": "2026-06-30",
   "cash": 0.15,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-30",
   "slug": null
  },
  {
@@ -3666,7 +3666,7 @@
   "ex": "2026-07-08",
   "cash": 5.0,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-31",
   "slug": null
  },
  {
@@ -9326,7 +9326,7 @@
   "ex": "2026-09-15",
   "cash": 3.5,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-13",
   "slug": null
  },
  {
@@ -9676,7 +9676,7 @@
   "ex": "2026-09-17",
   "cash": 1.074628,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-16",
   "slug": null
  },
  {
@@ -11254,7 +11254,7 @@
   "name": "元大台灣價值高息",
   "kind": "息",
   "ex": "2026-12-10",
-  "cash": null,
+  "cash": 0.06,
   "stock_rate": null,
   "pay": "2027-01-04",
   "slug": "00940-dividend-calculator"
@@ -11727,6 +11727,46 @@
   "cash": 1.8,
   "stock_rate": null,
   "pay": "2027-01-22",
+  "slug": null
+ },
+ {
+  "code": "5306",
+  "name": "桂盟",
+  "kind": "息",
+  "ex": "2026-12-21",
+  "cash": 1.247762,
+  "stock_rate": null,
+  "pay": "2027-01-15",
+  "slug": null
+ },
+ {
+  "code": "1727",
+  "name": "中華化",
+  "kind": "權",
+  "ex": "2026-12-22",
+  "cash": null,
+  "stock_rate": null,
+  "pay": null,
+  "slug": null
+ },
+ {
+  "code": "4562",
+  "name": "穎漢",
+  "kind": "權",
+  "ex": "2026-12-22",
+  "cash": null,
+  "stock_rate": null,
+  "pay": null,
+  "slug": null
+ },
+ {
+  "code": "6924",
+  "name": "榮惠-KY創",
+  "kind": "權",
+  "ex": "2026-12-22",
+  "cash": null,
+  "stock_rate": null,
+  "pay": null,
   "slug": null
  },
  {
