@@ -1,185 +1,5 @@
 [
  {
-  "code": "01010T",
-  "name": "京城樂富R1",
-  "kind": "息",
-  "ex": "2026-06-08",
-  "cash": 0.098474,
-  "stock_rate": null,
-  "pay": "2026-07-03",
-  "slug": null
- },
- {
-  "code": "1219",
-  "name": "福壽",
-  "kind": "息",
-  "ex": "2026-06-08",
-  "cash": 0.5,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "3036",
-  "name": "文曄",
-  "kind": "息",
-  "ex": "2026-06-08",
-  "cash": 7.795026,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "3406",
-  "name": "玉晶光",
-  "kind": "息",
-  "ex": "2026-06-08",
-  "cash": 17.0,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "3443",
-  "name": "創意",
-  "kind": "息",
-  "ex": "2026-06-08",
-  "cash": 20.0,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "4958",
-  "name": "臻鼎-KY",
-  "kind": "息",
-  "ex": "2026-06-08",
-  "cash": 3.421698,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "6658",
-  "name": "聯策",
-  "kind": "息",
-  "ex": "2026-06-08",
-  "cash": 1.2,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "00940",
-  "name": "元大台灣價值高息",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 0.05,
-  "stock_rate": null,
-  "pay": "2026-07-01",
-  "slug": "00940-dividend-calculator"
- },
- {
-  "code": "1416",
-  "name": "廣豐",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 0.57,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "1733",
-  "name": "五鼎",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 1.3,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "2114",
-  "name": "鑫永銓",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 5.0,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "2731",
-  "name": "雄獅",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 12.8,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "4994",
-  "name": "傳奇",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 3.0,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "6412",
-  "name": "群電",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 3.7,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "6936",
-  "name": "永鴻生技",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 1.51,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "7791",
-  "name": "皇家可口",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 3.81,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "9924",
-  "name": "福興",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 2.5,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "9940",
-  "name": "信義",
-  "kind": "息",
-  "ex": "2026-06-09",
-  "cash": 0.6,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
   "code": "1473",
   "name": "台南",
   "kind": "息",
@@ -2246,7 +2066,7 @@
   "ex": "2026-06-29",
   "cash": 1.6,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-31",
   "slug": null
  },
  {
@@ -2946,7 +2766,7 @@
   "ex": "2026-07-02",
   "cash": 7.5,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-30",
   "slug": null
  },
  {
@@ -3266,7 +3086,7 @@
   "ex": "2026-07-06",
   "cash": 7.113868,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-07-31",
   "slug": null
  },
  {
@@ -5306,7 +5126,7 @@
   "ex": "2026-07-16",
   "cash": 13.418095,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-08-12",
   "slug": null
  },
  {
@@ -9796,7 +9616,7 @@
   "ex": "2026-09-29",
   "cash": 0.8,
   "stock_rate": null,
-  "pay": null,
+  "pay": "2026-10-30",
   "slug": null
  },
  {
@@ -11314,7 +11134,7 @@
   "name": "主動摩根台灣鑫收",
   "kind": "息",
   "ex": "2026-12-14",
-  "cash": null,
+  "cash": 0.133,
   "stock_rate": null,
   "pay": "2027-01-05",
   "slug": null
@@ -11414,7 +11234,7 @@
   "name": "兆豐龍頭等權重",
   "kind": "息",
   "ex": "2026-12-16",
-  "cash": null,
+  "cash": 0.8,
   "stock_rate": null,
   "pay": "2027-01-06",
   "slug": null
@@ -11444,7 +11264,7 @@
   "name": "兆豐電子高息等權",
   "kind": "息",
   "ex": "2026-12-16",
-  "cash": null,
+  "cash": 0.22,
   "stock_rate": null,
   "pay": "2027-01-06",
   "slug": "00943-dividend-calculator"
@@ -11780,6 +11600,36 @@
   "slug": null
  },
  {
+  "code": "2474",
+  "name": "可成",
+  "kind": "息",
+  "ex": "2026-12-23",
+  "cash": 3.321435,
+  "stock_rate": null,
+  "pay": "2027-01-20",
+  "slug": null
+ },
+ {
+  "code": "2753",
+  "name": "八方雲集",
+  "kind": "息",
+  "ex": "2026-12-23",
+  "cash": 4.95238,
+  "stock_rate": null,
+  "pay": "2027-01-20",
+  "slug": null
+ },
+ {
+  "code": "5434",
+  "name": "崇越",
+  "kind": "權",
+  "ex": "2026-12-23",
+  "cash": null,
+  "stock_rate": null,
+  "pay": null,
+  "slug": null
+ },
+ {
   "code": "1707",
   "name": "葡萄王",
   "kind": "息",
@@ -11787,6 +11637,16 @@
   "cash": 1.9,
   "stock_rate": null,
   "pay": "2027-01-28",
+  "slug": null
+ },
+ {
+  "code": "7631",
+  "name": "聚賢研發-創",
+  "kind": "息",
+  "ex": "2026-12-30",
+  "cash": 1.986552,
+  "stock_rate": null,
+  "pay": "2027-01-29",
   "slug": null
  }
 ]
