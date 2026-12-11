@@ -1,65 +1,5 @@
 [
  {
-  "code": "1473",
-  "name": "台南",
-  "kind": "息",
-  "ex": "2026-06-10",
-  "cash": 0.5,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "1515",
-  "name": "力山",
-  "kind": "息",
-  "ex": "2026-06-10",
-  "cash": 0.6,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "2421",
-  "name": "建準",
-  "kind": "息",
-  "ex": "2026-06-10",
-  "cash": 5.24042,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "2637",
-  "name": "慧洋-KY",
-  "kind": "息",
-  "ex": "2026-06-10",
-  "cash": 3.5,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "6271",
-  "name": "同欣電",
-  "kind": "息",
-  "ex": "2026-06-10",
-  "cash": 3.0,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
-  "code": "910322",
-  "name": "康師傅-DR",
-  "kind": "息",
-  "ex": "2026-06-10",
-  "cash": 1.840312,
-  "stock_rate": null,
-  "pay": null,
-  "slug": null
- },
- {
   "code": "1312",
   "name": "國喬",
   "kind": "權",
@@ -11144,7 +11084,7 @@
   "name": "台新永續高息中小",
   "kind": "息",
   "ex": "2026-12-15",
-  "cash": null,
+  "cash": 0.12,
   "stock_rate": null,
   "pay": "2027-01-06",
   "slug": "00936-dividend-calculator"
@@ -11154,7 +11094,7 @@
   "name": "台新AI優息動能",
   "kind": "息",
   "ex": "2026-12-15",
-  "cash": null,
+  "cash": 0.02,
   "stock_rate": null,
   "pay": "2027-01-06",
   "slug": null
@@ -11184,7 +11124,7 @@
   "name": "國泰台灣科技龍頭",
   "kind": "息",
   "ex": "2026-12-16",
-  "cash": null,
+  "cash": 1.35,
   "stock_rate": null,
   "pay": "2027-01-12",
   "slug": null
@@ -11637,6 +11577,16 @@
   "cash": 1.9,
   "stock_rate": null,
   "pay": "2027-01-28",
+  "slug": null
+ },
+ {
+  "code": "6831",
+  "name": "邁科",
+  "kind": "權",
+  "ex": "2026-12-30",
+  "cash": null,
+  "stock_rate": null,
+  "pay": null,
   "slug": null
  },
  {
