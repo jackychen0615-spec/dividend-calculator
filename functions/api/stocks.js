@@ -47,11 +47,28 @@ async function readTwseRows(res) {
   });
 }
 
+// TWSE 日期欄位可能是 "20261210"、"2026/12/10" 或民國 "1151209" / "115/12/10"，
+// 統一轉成 YYYY-MM-DD。回傳 null 表示無法判斷（呼叫端不應編造日期）。
+function normalizeTwseDate(raw) {
+  if (!raw) return null;
+  const s = String(raw).trim();
+  let m = s.match(/^(\d{4})(\d{2})(\d{2})$/);
+  if (m) return `${m[1]}-${m[2]}-${m[3]}`;
+  m = s.match(/^(\d{3})(\d{2})(\d{2})$/);
+  if (m) return `${parseInt(m[1], 10) + 1911}-${m[2]}-${m[3]}`;
+  m = s.match(/^(\d{4})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
+  if (m) return `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
+  m = s.match(/^(\d{2,3})[\/\-](\d{1,2})[\/\-](\d{1,2})$/);
+  if (m) return `${parseInt(m[1], 10) + 1911}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
+  return null;
+}
+
 export async function onRequest(context) {
   // 判斷台灣時間
   const now = new Date();
   const twHour = (now.getUTCHours() + 8) % 24;
   const twDay = new Date(now.getTime() + 8 * 3600 * 1000).getUTCDay(); // 0=Sun, 6=Sat
+  const twDateStr = new Date(now.getTime() + 8 * 3600 * 1000).toISOString().slice(0, 10); // 台灣今天 YYYY-MM-DD
   const isWeekday = twDay >= 1 && twDay <= 5;
   const isMarketHours = isWeekday && twHour >= 9 && twHour < 14;
   const isAfterClose = isWeekday && twHour >= 14 && twHour < 15;
@@ -92,6 +109,9 @@ export async function onRequest(context) {
   const snapshotCacheKey = new Request('https://gulicalc-internal.invalid/api/stocks/market-snapshot-v1');
 
   let stocks = null;
+  // dataDate：這批股價真正的交易日（TWSE 收盤檔的日期；盤中即時價就是今天）。
+  // 注意：lastUpdated 只是這次回應的 serve-time，不能當資料日期用。
+  let dataDate = null;
   let cacheStatus = 'MISS';
 
   const cachedSnapshot = await cache.match(snapshotCacheKey);
@@ -100,6 +120,7 @@ export async function onRequest(context) {
       const cachedJson = await cachedSnapshot.json();
       if (Array.isArray(cachedJson.stocks)) {
         stocks = cachedJson.stocks;
+        dataDate = cachedJson.dataDate || null;
         cacheStatus = 'HIT';
       }
     } catch (e) {
@@ -222,6 +243,9 @@ export async function onRequest(context) {
           }
         } catch (e) { /* continue */ }
 
+        // 盤中即時價就是今天的交易日
+        dataDate = twDateStr;
+
       } else {
         // === 盤後 / 週末：用收盤價 API ===
         const priceRes = await fetch('https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL', { headers });
@@ -234,6 +258,9 @@ export async function onRequest(context) {
         }
 
         const priceData = await readTwseRows(priceRes);
+        // 收盤檔第一筆的 Date 就是這批收盤價真正的交易日（例如 "1151209" = 2026-12-09）
+        const dateRow = priceData.find((r) => r.Date);
+        dataDate = normalizeTwseDate(dateRow && dateRow.Date);
         const priceMap = {};
         for (const item of priceData) {
           if (item.Code && item.ClosingPrice) {
@@ -307,7 +334,7 @@ export async function onRequest(context) {
 
       // 只有成功組好完整 snapshot 才快取（不快取 upstream 錯誤/空結果）。
       if (stocks.length > 0) {
-        context.waitUntil(cache.put(snapshotCacheKey, new Response(JSON.stringify({ stocks }), {
+        context.waitUntil(cache.put(snapshotCacheKey, new Response(JSON.stringify({ stocks, dataDate }), {
           headers: {
             'Content-Type': 'application/json',
             'Cache-Control': `public, max-age=${EDGE_CACHE_TTL}`
@@ -338,6 +365,8 @@ export async function onRequest(context) {
 
   const result = {
     lastUpdated: new Date().toISOString(),
+    // dataDate：這批股價真正的交易日；lastUpdated 只是 serve-time，首頁日期請讀 dataDate
+    dataDate: dataDate,
     mode: isMarketHours ? 'realtime' : 'closing',
     cacheTTL: cacheTTL,
     count: responseStocks.length,

@@ -116,6 +116,62 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "股利怎麼算？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "就是「你有幾股 x 每股配多少錢」。比方說你有一張兆豐金（1,000 股），每股配 1.75 元，你就領 1,750 元。上面選好 ETF 或股票、輸入持有數量，就幫你算好了。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "殖利率是什麼？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "簡單講就是「你花的錢，每年靠股利拿回幾%」。公式：每股股利 / 你的買入價 x 100%。買在 50 元、配 2 元，殖利率就是 4%。跟銀行定存利率的概念一樣，只是股價會漲跌。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "一張股票可以領多少股利？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "一張 = 1,000 股，所以直接乘就好。每股配 3 元的話，一張就是 3,000 元。持有五張就 15,000 元，入帳日直接匯到你的交割帳戶。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "現金股利跟股票股利差在哪？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "現金股利就是直接發錢給你，股票股利是多給你股票。大部分存股族比較喜歡現金股利，因為錢直接入帳，想花就花、想再投就再投，比較有彈性。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "殖利率高就是好股票嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "不一定。有些股票殖利率 10% 看起來很香，但那可能是因為股價跌了一半才顯得高。重點是看公司有沒有穩定賺錢、連續配息夠不夠久、除息後股價有沒有漲回來（填息）。三個都 OK 才是真的好。"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "配息會被扣稅嗎？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "會。單次配息達 2 萬元，就以該筆全額扣 2.11% 的二代健保補充保費（不是只扣超過 2 萬的部分）；另外股利所得要併入綜所稅，或選擇 28% 分開計稅。約 94.1 萬元只是「8.5% 股利可抵減稅額達到每戶 8 萬元上限」的位置，不是兩種計稅方式的分界點；實際哪種划算要看全戶所得與扣除額試算。我寫了一篇詳細算給你看。"
+        }
+      }
+    ]
+  }
+  </script>
   <meta name="google-adsense-account" content="ca-pub-8090613843493309">
   <script>try{if(localStorage.getItem("gulicalc_theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <script src="https://analytics.ahrefs.com/analytics.js" data-key="X+jsuTu32Ud/0GvQj6g+ow" async></script>
@@ -485,7 +541,7 @@
       <a href="articles/0050-dividend-calculator" class="proto-etf-card"><div class="code">0050</div><div class="name">元大台灣50</div><div class="row"><span class="price">$114.95</span><span class="yield">1.4%</span></div></a>
       <a href="articles/tsmc-dividend-calculator" class="proto-etf-card"><div class="code">2330</div><div class="name">台積電</div><div class="row"><span class="price">查看試算</span><span class="yield">&rarr;</span></div></a>
     </div>
-    <p style="font-size:.72rem;color:var(--text-muted);margin:.6rem 0 0;">價格為 2026-10-08 收盤，殖利率＝近12個月配息（證交所除息紀錄）÷ 收盤價，實際請以官方公告為準。</p>
+    <p id="protoEtfPriceNote" style="font-size:.72rem;color:var(--text-muted);margin:.6rem 0 0;">價格為 2026-10-08 收盤，殖利率＝近12個月配息（證交所除息紀錄）÷ 收盤價，實際請以官方公告為準。</p>
 
     <!-- 熱門比較 -->
     <div class="proto-section-head">
@@ -951,12 +1007,47 @@ function closePwa(ok){
   // 資料平面。API 失敗時 mergeStocks(live=[], stat) 會直接退回 stocks.json 全部內容。
   window._gulicalcStocksPromise = Promise.all([
     fetch('/api/stocks').then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }),
-    fetch('data/stocks.json').then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
+    fetch('data/stocks.json').then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }),
+    fetch('/api/etf-dividends').then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
   ]).then(function(res){
     var live = (res[0] && res[0].stocks) ? res[0].stocks : [];
     var stat = (res[1] && res[1].stocks) ? res[1].stocks : [];
     stocksData = mergeStocks(live, stat);
     console.log('Stocks loaded:', stocksData.length, '(live ' + live.length + ' + static ' + stat.length + ')');
+    // P0（2026-12-11）：首頁日期改為 API 的真實交易日 dataDate。
+    // lastUpdated 只是 serve-time（永遠約等於今天），不能當資料日期用；
+    // API 失敗或無 dataDate 時沿用 HTML 寫死的靜態文字，不顯示錯誤日期。
+    // 同批資料也更新 ETF 網格的價格（/api/stocks）與殖利率（/api/etf-dividends），
+    // 日期與價格才會一致；00919 兩個 API 都沒有殖利率，殖利率沿用靜態值。
+    (function updateHomepageFreshness(api, etf){
+      var d = api && api.dataDate;
+      if (!d || !/^\d{4}-\d{2}-\d{2}$/.test(d)) return;
+      var src = document.getElementById('protoQaSource');
+      if (src) src.textContent = src.textContent.replace(/資料日期 \d{4}-\d{2}-\d{2}/, '資料日期 ' + d);
+      var note = document.getElementById('protoEtfPriceNote');
+      if (note) {
+        var label = (api.mode === 'realtime') ? '即時價' : '收盤';
+        note.textContent = note.textContent.replace(/價格為 \d{4}-\d{2}-\d{2} 收盤/, '價格為 ' + d + ' ' + label);
+      }
+      var byCode = {};
+      (api.stocks || []).forEach(function(s){ if (s.code) byCode[s.code] = s; });
+      var etfData = (etf && etf.data) ? etf.data : {};
+      document.querySelectorAll('.proto-etf-card').forEach(function(card){
+        var codeEl = card.querySelector('.code');
+        var priceEl = card.querySelector('.price');
+        var yieldEl = card.querySelector('.yield');
+        if (!codeEl || !priceEl) return;
+        if (priceEl.textContent.trim().charAt(0) !== '$') return; // 2330 是「查看試算」按鈕，不改
+        var code = codeEl.textContent.trim();
+        var s = byCode[code];
+        if (!s || !s.price) return;
+        priceEl.textContent = '$' + Number(s.price).toFixed(2);
+        var y = null;
+        if (etfData[code] && etfData[code].yield != null) y = etfData[code].yield;
+        else if (s.dividendYield != null) y = s.dividendYield;
+        if (yieldEl && y != null) yieldEl.textContent = Number(y).toFixed(1) + '%';
+      });
+    })(res[0], res[2]);
     return stocksData;
   });
 
