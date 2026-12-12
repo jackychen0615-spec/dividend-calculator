@@ -8,40 +8,6 @@ X-WR-TIMEZONE:Asia/Taipei
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:buy-2330-2026-06-11@gulicalc.com
-DTSTAMP:20260610T000000Z
-DTSTART;VALUE=DATE:20260610
-DTEND;VALUE=DATE:20260611
-SUMMARY:2330 最後買進日（6/11 除息）
-DESCRIPTION:2330 台積電 將在 6/11 除息（6 元）。今天收盤時
- 持有，才領得到這次配息。\n試算：https://gulicalc.com/articl
- es/tsmc-dividend-calculator
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:2330 最後買進日（6/11 除息）
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ex-2330-2026-06-11@gulicalc.com
-DTSTAMP:20260611T000000Z
-DTSTART;VALUE=DATE:20260611
-DTEND;VALUE=DATE:20260612
-SUMMARY:2330 台積電 除息（6 元）
-DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
- ttps://gulicalc.com/articles/tsmc-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-2330-2026-07-09@gulicalc.com
-DTSTAMP:20260709T000000Z
-DTSTART;VALUE=DATE:20260709
-DTEND;VALUE=DATE:20260710
-SUMMARY:2330 台積電 股利發放（6 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/tsmc-divi
- dend-calculator
-END:VEVENT
-BEGIN:VEVENT
 UID:buy-00936-2026-06-15@gulicalc.com
 DTSTAMP:20260612T000000Z
 DTSTART;VALUE=DATE:20260612
@@ -98,16 +64,6 @@ DTEND;VALUE=DATE:20260617
 SUMMARY:00900 富邦特選高股息30 除息（0.075 元）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00900-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-00900-2026-07-09@gulicalc.com
-DTSTAMP:20260709T000000Z
-DTSTART;VALUE=DATE:20260709
-DTEND;VALUE=DATE:20260710
-SUMMARY:00900 富邦特選高股息30 股利發放（0.075 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
- idend-calculator
 END:VEVENT
 BEGIN:VEVENT
 UID:buy-00915-2026-06-16@gulicalc.com
@@ -1018,16 +974,6 @@ DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00882-dividend-calculator
 END:VEVENT
 BEGIN:VEVENT
-UID:pay-00882-2026-08-11@gulicalc.com
-DTSTAMP:20260811T000000Z
-DTSTART;VALUE=DATE:20260811
-DTEND;VALUE=DATE:20260812
-SUMMARY:00882 中信中國高股息 股利發放（0.55 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00882-div
- idend-calculator
-END:VEVENT
-BEGIN:VEVENT
 UID:buy-00900-2026-07-16@gulicalc.com
 DTSTAMP:20260715T000000Z
 DTSTART;VALUE=DATE:20260715
@@ -1050,16 +996,6 @@ DTEND;VALUE=DATE:20260717
 SUMMARY:00900 富邦特選高股息30 除息（0.075 元）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00900-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-00900-2026-08-10@gulicalc.com
-DTSTAMP:20260810T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-SUMMARY:00900 富邦特選高股息30 股利發放（0.075 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
- idend-calculator
 END:VEVENT
 BEGIN:VEVENT
 UID:buy-00927-2026-07-16@gulicalc.com
@@ -1220,16 +1156,6 @@ DTEND;VALUE=DATE:20260722
 SUMMARY:0050 元大台灣50 除息（0.6 元）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/0050-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-0050-2026-08-10@gulicalc.com
-DTSTAMP:20260810T000000Z
-DTSTART;VALUE=DATE:20260810
-DTEND;VALUE=DATE:20260811
-SUMMARY:0050 元大台灣50 股利發放（0.6 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/0050-divi
- dend-calculator
 END:VEVENT
 BEGIN:VEVENT
 UID:buy-0056-2026-07-21@gulicalc.com
@@ -1664,16 +1590,6 @@ DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00900-dividend-calculator
 END:VEVENT
 BEGIN:VEVENT
-UID:pay-00900-2026-09-10@gulicalc.com
-DTSTAMP:20260910T000000Z
-DTSTART;VALUE=DATE:20260910
-DTEND;VALUE=DATE:20260911
-SUMMARY:00900 富邦特選高股息30 股利發放（0.075 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
- idend-calculator
-END:VEVENT
-BEGIN:VEVENT
 UID:buy-00932-2026-08-18@gulicalc.com
 DTSTAMP:20260817T000000Z
 DTSTART;VALUE=DATE:20260817
@@ -1696,16 +1612,6 @@ DTEND;VALUE=DATE:20260819
 SUMMARY:00932 兆豐永續高息等權 除息（0.23 元）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00932-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-00932-2026-09-04@gulicalc.com
-DTSTAMP:20260904T000000Z
-DTSTART;VALUE=DATE:20260904
-DTEND;VALUE=DATE:20260905
-SUMMARY:00932 兆豐永續高息等權 股利發放（0.23 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00932-div
- idend-calculator
 END:VEVENT
 BEGIN:VEVENT
 UID:buy-00934-2026-08-18@gulicalc.com
@@ -1934,16 +1840,6 @@ DTEND;VALUE=DATE:20260917
 SUMMARY:00900 富邦特選高股息30 除息（0.075 元）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00900-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-00900-2026-10-14@gulicalc.com
-DTSTAMP:20261014T000000Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-SUMMARY:00900 富邦特選高股息30 股利發放（0.075 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
- idend-calculator
 END:VEVENT
 BEGIN:VEVENT
 UID:buy-00915-2026-09-16@gulicalc.com
@@ -2344,16 +2240,6 @@ DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00900-dividend-calculator
 END:VEVENT
 BEGIN:VEVENT
-UID:pay-00900-2026-11-12@gulicalc.com
-DTSTAMP:20261112T000000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:00900 富邦特選高股息30 股利發放（0.075 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
- idend-calculator
-END:VEVENT
-BEGIN:VEVENT
 UID:buy-00927-2026-10-19@gulicalc.com
 DTSTAMP:20261016T000000Z
 DTSTART;VALUE=DATE:20261016
@@ -2718,16 +2604,6 @@ DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00900-dividend-calculator
 END:VEVENT
 BEGIN:VEVENT
-UID:pay-00900-2026-12-10@gulicalc.com
-DTSTAMP:20261210T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:00900 富邦特選高股息30 股利發放（0.075 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
- idend-calculator
-END:VEVENT
-BEGIN:VEVENT
 UID:buy-00932-2026-11-17@gulicalc.com
 DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261116
@@ -2750,16 +2626,6 @@ DTEND;VALUE=DATE:20261118
 SUMMARY:00932 兆豐永續高息等權 除息（0.23 元）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00932-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-00932-2026-12-04@gulicalc.com
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:00932 兆豐永續高息等權 股利發放（0.23 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00932-div
- idend-calculator
 END:VEVENT
 BEGIN:VEVENT
 UID:buy-00934-2026-11-17@gulicalc.com
@@ -3022,16 +2888,6 @@ DTEND;VALUE=DATE:20261217
 SUMMARY:00900 富邦特選高股息30 除息（金額待公告）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00900-dividend-calculator
-END:VEVENT
-BEGIN:VEVENT
-UID:pay-00900-2027-01-12@gulicalc.com
-DTSTAMP:20270112T000000Z
-DTSTART;VALUE=DATE:20270112
-DTEND;VALUE=DATE:20270113
-SUMMARY:00900 富邦特選高股息30 股利發放（金額待公告）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00900-div
- idend-calculator
 END:VEVENT
 BEGIN:VEVENT
 UID:buy-00915-2026-12-16@gulicalc.com

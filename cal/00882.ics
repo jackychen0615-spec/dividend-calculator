@@ -31,14 +31,4 @@ SUMMARY:00882 中信中國高股息 除息（0.55 元）
 DESCRIPTION:今天是除息交易日，開盤參考價會扣除配息。\nh
  ttps://gulicalc.com/articles/00882-dividend-calculator
 END:VEVENT
-BEGIN:VEVENT
-UID:pay-00882-2026-08-11@gulicalc.com
-DTSTAMP:20260811T000000Z
-DTSTART;VALUE=DATE:20260811
-DTEND;VALUE=DATE:20260812
-SUMMARY:00882 中信中國高股息 股利發放（0.55 元）
-DESCRIPTION:現金股利預計今天匯入交割銀行帳戶（扣匯費與
- 二代健保補充保費後）。\nhttps://gulicalc.com/articles/00882-div
- idend-calculator
-END:VEVENT
 END:VCALENDAR
